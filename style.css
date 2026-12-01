@@ -296,3 +296,22 @@ body.selmode .tapzone.mid{display:none}
 [data-theme=dark] .schip.ok,[data-theme=black] .schip.ok{border-color:#4cc790} [data-theme=dark] .schip.ok i,[data-theme=black] .schip.ok i{background:#4cc790}
 @keyframes schipPulse{50%{opacity:.25}}
 @media (prefers-reduced-motion:reduce){.schip.busy i{animation:none}}
+
+/* v3: 가운데를 눌러 나오는 아래 막대 — 장 이름과 진행도를 한 줄로 합치고 여백을 줄여서 책 글자를 가리지 않게 */
+.chrome.bottom{padding:5px calc(var(--sar) + 12px) calc(var(--sab) + 2px) calc(var(--sal) + 12px)}
+.binfo{display:flex;align-items:baseline;justify-content:center;gap:8px;min-width:0;font-size:12.5px;line-height:1.3;color:var(--muted)}
+.binfo .chapter{flex:0 1 auto;min-width:0;font-size:inherit}
+.binfo .progress{flex:none;font-size:inherit;white-space:nowrap}
+.binfo .chapter:not(:empty) + .progress::before{content:'·';margin-right:8px}
+.chrome.bottom .seek{gap:4px}
+.chrome.bottom .seek .icon.small{width:34px;height:30px}
+.chrome.bottom #slider{height:28px}
+/* 화면 아래 작은 진행 표시(7.1% · ⏱ 8:37)는 한 줄로 */
+#miniProgress{white-space:nowrap}
+/* v3: 위 막대도 낮춰서 첫 줄을 가리지 않게 (글자는 12px만 내려서 시작) */
+#viewer{padding-top:calc(var(--sat) + 20px)}
+.chrome.top{padding:calc(var(--sat) + 2px) calc(var(--sar) + 8px) 2px calc(var(--sal) + 8px)}
+.chrome.top .icon{width:40px;height:32px;font-size:22px}
+.chrome.top .title{font-size:14px}
+.menu{top:calc(var(--sat) + 42px)}
+.settings{top:calc(var(--sat) + 42px)}

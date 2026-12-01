@@ -21,7 +21,7 @@
 <!-- 서재 -->
 <main id="library" class="view">
   <header class="lib-head">
-    <div class="lib-title"><button id="btnFolderBack" class="btn ghost small" hidden>‹ 서재</button><h1 id="libTitle">내 서재</h1><span id="appVer" class="ver">v2</span><button type="button" id="syncChip" class="schip off" aria-live="polite" aria-label="기기 동기화 상태"><i></i><span id="syncChipTxt">동기화 꺼짐</span></button></div>
+    <div class="lib-title"><button id="btnFolderBack" class="btn ghost small" hidden>‹ 서재</button><h1 id="libTitle">내 서재</h1><span id="appVer" class="ver">v3</span><button type="button" id="syncChip" class="schip off" aria-live="polite" aria-label="기기 동기화 상태"><i></i><span id="syncChipTxt">동기화 꺼짐</span></button></div>
     <div class="lib-actions">
       <button id="btnNewFolder" class="btn ghost">+ 폴더</button>
       <button id="btnRename" class="btn ghost" hidden>이름 변경</button>
@@ -72,13 +72,12 @@
   </nav>
 
   <footer id="bottombar" class="chrome bottom">
-    <div id="chapterLabel" class="chapter"></div>
+    <div class="binfo"><span id="chapterLabel" class="chapter"></span><span class="progress"><span id="progressLabel">0%</span> <span id="readTimer" class="timer"></span></span></div>
     <div class="seek">
       <button id="btnPrev" class="icon small" aria-label="이전">‹</button>
       <input id="slider" type="range" min="0" max="1000" value="0">
       <button id="btnNext" class="icon small" aria-label="다음">›</button>
     </div>
-    <div class="progress"><span id="progressLabel">0%</span> <span id="readTimer" class="timer"></span></div>
   </footer>
 
   <div id="loading" class="loading" hidden>불러오는 중…</div>
